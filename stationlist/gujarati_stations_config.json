@@ -1,0 +1,33 @@
+{
+  "variant": "gujarati",
+  "config_version": 1,
+  "last_updated": "2026-05-26T12:48:21.612199",
+  "station_count": 2,
+  "manually_verified_count": 2,
+  "stations": [
+    {
+      "id": "rb_881ac340-4d36-4b94-825f-58b227170079",
+      "title": "AIR Gujarati",
+      "uri": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio135/playlist.m3u8",
+      "genre": "",
+      "logo_url": "",
+      "provider": "Radio Browser",
+      "added_on": "2026-05-26",
+      "manual_verified": true,
+      "manual_rejected": false,
+      "verified_at": "2026-05-26"
+    },
+    {
+      "id": "rb_fa7cd74b-ee5b-462a-903e-399a47b796d1",
+      "title": "AIR VBS Ahmedabad",
+      "uri": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio037/chunklist.m3u8",
+      "genre": "bollywood,gujarati,vbs,vividhbharti",
+      "logo_url": "",
+      "provider": "Radio Browser",
+      "added_on": "2026-05-26",
+      "manual_verified": true,
+      "manual_rejected": false,
+      "verified_at": "2026-05-26"
+    }
+  ]
+}

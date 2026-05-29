@@ -1,0 +1,97 @@
+{
+  "variant": "marathi",
+  "config_version": 2,
+  "last_updated": "2026-05-26T12:22:29.822428",
+  "station_count": 8,
+  "manually_verified_count": 8,
+  "stations": [
+    {
+      "id": "rb_535f45c2-5d4b-4bac-aaff-88e85bd445a8",
+      "title": "Maayboli Marathi",
+      "uri": "http://stream.zeno.fm/48kybvzrwfeuv",
+      "genre": "",
+      "logo_url": "",
+      "provider": "Radio Browser",
+      "added_on": "2026-05-26",
+      "manual_verified": true,
+      "verified_at": "2026-05-26"
+    },
+    {
+      "id": "rb_04b25c2b-854a-4c3d-a00a-2cb1eb0961d1",
+      "title": "AIR FM Rainbow Mumbai",
+      "uri": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio008/hlspbaudio008_Auto.m3u8",
+      "genre": "",
+      "logo_url": "",
+      "provider": "Radio Browser",
+      "added_on": "2026-05-26",
+      "manual_verified": true,
+      "verified_at": "2026-05-26"
+    },
+    {
+      "id": "rb_df3dfbcd-0666-42f1-af5f-563bc8508e90",
+      "title": "FM Gold Mumbai",
+      "uri": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio007/hlspbaudio007_Auto.m3u8",
+      "genre": "",
+      "logo_url": "https://onlineradiohub.com/wp-content/uploads/2023/07/fmgold-mumbai.jpg",
+      "provider": "Radio Browser",
+      "added_on": "2026-05-26",
+      "manual_verified": true,
+      "verified_at": "2026-05-26"
+    },
+    {
+      "id": "rb_6d1e6d60-5c25-423c-9d3c-1466b2aeb50e",
+      "title": "Radio DS mumbai",
+      "uri": "https://streamasiacdn.atc-labs.com/radiods.aac",
+      "genre": "music",
+      "logo_url": "null",
+      "provider": "Radio Browser",
+      "added_on": "2026-05-26",
+      "manual_verified": true,
+      "verified_at": "2026-05-26"
+    },
+    {
+      "id": "rb_4c9b5f1c-8d3b-4855-9ac0-eb9cf56a2566",
+      "title": "Vividh Bharti Mumbai",
+      "uri": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio011/hlspbaudio011_Auto.m3u8",
+      "genre": "",
+      "logo_url": "https://onlineradiohub.com/wp-content/uploads/2023/07/vividh-bharathi-mumbai.jpg",
+      "provider": "Radio Browser",
+      "added_on": "2026-05-26",
+      "manual_verified": true,
+      "verified_at": "2026-05-26"
+    },
+    {
+      "id": "rb_bbd6e74d-85cd-495d-aea5-1da1f34863fc",
+      "title": "AIR Pune AM",
+      "uri": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio012/playlist.m3u8",
+      "genre": "marathi,pune,pune am,vividh bharti pune",
+      "logo_url": "",
+      "provider": "Radio Browser",
+      "added_on": "2026-05-26",
+      "manual_verified": true,
+      "verified_at": "2026-05-26"
+    },
+    {
+      "id": "rb_71c8f585-b0d7-4268-94b1-7af897d4291e",
+      "title": "AIR Pune FM",
+      "uri": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio013/playlist.m3u8",
+      "genre": "hindi,india,marathi,pune",
+      "logo_url": "",
+      "provider": "Radio Browser",
+      "added_on": "2026-05-26",
+      "manual_verified": true,
+      "verified_at": "2026-05-26"
+    },
+    {
+      "id": "rb_0923786e-4a3c-4149-b7fa-154fe4f6e410",
+      "title": "AIR Nagpur",
+      "uri": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio070/playlist.m3u8",
+      "genre": "drama,infotainment,music,news",
+      "logo_url": "",
+      "provider": "Radio Browser",
+      "added_on": "2026-05-26",
+      "manual_verified": true,
+      "verified_at": "2026-05-26"
+    }
+  ]
+}

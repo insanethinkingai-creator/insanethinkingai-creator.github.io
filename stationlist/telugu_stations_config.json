@@ -1,0 +1,117 @@
+{
+  "variant": "telugu",
+  "config_version": 1,
+  "last_updated": "2026-05-26T12:47:24.470207",
+  "station_count": 9,
+  "manually_verified_count": 9,
+  "stations": [
+    {
+      "id": "rb_003e39e9-aee0-4941-951e-0b8441f647a6",
+      "title": "Air telugu ",
+      "uri": "https://stream-151.zeno.fm/7kbt507d3qzuv",
+      "genre": "telugu",
+      "logo_url": "https://stream-151.zeno.fm/7kbt507d3qzuv",
+      "provider": "Radio Browser",
+      "added_on": "2026-05-26",
+      "manual_verified": true,
+      "manual_rejected": false,
+      "verified_at": "2026-05-26"
+    },
+    {
+      "id": "rb_769aef5c-a5ed-404a-87df-fb4103ee32f1",
+      "title": "FM Rainbow Vijaywada Telugu",
+      "uri": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio174/playlist.m3u8",
+      "genre": "classical",
+      "logo_url": "",
+      "provider": "Radio Browser",
+      "added_on": "2026-05-26",
+      "manual_verified": true,
+      "manual_rejected": false,
+      "verified_at": "2026-05-26"
+    },
+    {
+      "id": "rb_ea2b53c6-00c3-478c-b0d8-4732e6a0ff69",
+      "title": "London Telugu Radio",
+      "uri": "https://c8.radioboss.fm/stream/33",
+      "genre": "classical",
+      "logo_url": "",
+      "provider": "Radio Browser",
+      "added_on": "2026-05-26",
+      "manual_verified": true,
+      "manual_rejected": false,
+      "verified_at": "2026-05-26"
+    },
+    {
+      "id": "rb_c8e3fb11-e665-4486-98fd-9cf2e58c4991",
+      "title": "Melody Radio Telugu",
+      "uri": "https://a1.asurahosting.com:9580/radio.mp3",
+      "genre": "classical",
+      "logo_url": "",
+      "provider": "Radio Browser",
+      "added_on": "2026-05-26",
+      "manual_verified": true,
+      "manual_rejected": false,
+      "verified_at": "2026-05-26"
+    },
+    {
+      "id": "rb_84338cd3-79a8-4da0-b454-b89ce588a89e",
+      "title": "AIR Hyderabad A",
+      "uri": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio032/playlist.m3u8",
+      "genre": "news talk",
+      "logo_url": "",
+      "provider": "Radio Browser",
+      "added_on": "2026-05-26",
+      "manual_verified": true,
+      "manual_rejected": false,
+      "verified_at": "2026-05-26"
+    },
+    {
+      "id": "rb_bcf92941-0daf-44b0-b8af-bddee31bd9df",
+      "title": "FM 100 Pakistan Hyderabad",
+      "uri": "http://162.244.80.118:3024/stream.mp3?ver=517748",
+      "genre": "",
+      "logo_url": "http://fm100pakistan.com/favicon.ico",
+      "provider": "Radio Browser",
+      "added_on": "2026-05-26",
+      "manual_verified": true,
+      "manual_rejected": false,
+      "verified_at": "2026-05-26"
+    },
+    {
+      "id": "rb_cbcf8731-7a6b-4535-8b98-1ee4a0b1f8f3",
+      "title": "Fm Rainbow Hyderabad",
+      "uri": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio031/chunklist.m3u8",
+      "genre": "easy listening",
+      "logo_url": "",
+      "provider": "Radio Browser",
+      "added_on": "2026-05-26",
+      "manual_verified": true,
+      "manual_rejected": false,
+      "verified_at": "2026-05-26"
+    },
+    {
+      "id": "rb_36be6e9b-4750-4164-a307-cb7e604f06fe",
+      "title": "Radio Pakistan Hyderabad MW 1008 KHz",
+      "uri": "https://whmsonic.radio.gov.pk:8042/stream",
+      "genre": "",
+      "logo_url": "",
+      "provider": "Radio Browser",
+      "added_on": "2026-05-26",
+      "manual_verified": true,
+      "manual_rejected": false,
+      "verified_at": "2026-05-26"
+    },
+    {
+      "id": "rb_c13f96f9-1b60-4da2-816c-8af0c933ada4",
+      "title": "Vividh Bharati 102.8 FM in Hyderabad",
+      "uri": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio034/playlist.m3u8",
+      "genre": "country",
+      "logo_url": "",
+      "provider": "Radio Browser",
+      "added_on": "2026-05-26",
+      "manual_verified": true,
+      "manual_rejected": false,
+      "verified_at": "2026-05-26"
+    }
+  ]
+}
