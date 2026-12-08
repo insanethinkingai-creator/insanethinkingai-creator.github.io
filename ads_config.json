@@ -1,13 +1,13 @@
 {
   "global_ads_enabled": true,
   "global_notifications_enabled": true,
-  "config_version": 1,
+  "config_version": 2,
   "apps": {
     "malayalam": {
       "ads_enabled": true,
       "notifications_enabled": true,
-       "banner_ads_enabled": true,
-      "interstitial_ads_enabled": false,
+      "banner_ads_enabled": true,
+      "interstitial_ads_enabled": true,
       "package_name": "com.MyWorld.MalayalamRadio",
       "admob_app_id": "ca-app-pub-9317713735100349~4382069018",
       "banner_ad_unit_id": "ca-app-pub-9317713735100349/1827134614",
@@ -16,8 +16,8 @@
     "marathi": {
       "ads_enabled": true,
       "notifications_enabled": true,
-       "banner_ads_enabled": true,
-      "interstitial_ads_enabled": false,
+      "banner_ads_enabled": true,
+      "interstitial_ads_enabled": true,
       "package_name": "com.MyWorld.MarathiRadio",
       "admob_app_id": "ca-app-pub-9317713735100349~2905335815",
       "banner_ad_unit_id": "ca-app-pub-9317713735100349/7195934616",
@@ -26,7 +26,7 @@
     "tamil": {
       "ads_enabled": true,
       "banner_ads_enabled": true,
-      "interstitial_ads_enabled": false,
+      "interstitial_ads_enabled": true,
       "notifications_enabled": true,
       "package_name": "com.MyWorld.TamilRadio",
       "admob_app_id": "ca-app-pub-9317713735100349~4242468214",
@@ -37,7 +37,7 @@
       "ads_enabled": true,
       "notifications_enabled": true,
       "banner_ads_enabled": true,
-      "interstitial_ads_enabled": false,
+      "interstitial_ads_enabled": true,
       "package_name": "com.MyWorld.HindiRadio",
       "admob_app_id": "ca-app-pub-9317713735100349~3295922412",
       "banner_ad_unit_id": "ca-app-pub-9317713735100349/3515414268",
@@ -46,7 +46,7 @@
     "arabic": {
       "ads_enabled": true,
       "banner_ads_enabled": true,
-      "interstitial_ads_enabled": false,
+      "interstitial_ads_enabled": true,
       "notifications_enabled": true,
       "package_name": "com.MyWorld.ArabicRadio",
       "admob_app_id": "ca-app-pub-9317713735100349~7335535414",
@@ -54,10 +54,10 @@
       "interstitial_ad_unit_id": "ca-app-pub-9317713735100349/9781573163"
     },
     "punjabi": {
-      "ads_enabled": false,
+      "ads_enabled": true,
       "banner_ads_enabled": true,
-      "interstitial_ads_enabled": false,
-       "notifications_enabled": true,
+      "interstitial_ads_enabled": true,
+      "notifications_enabled": true,
       "package_name": "com.MyWorld.PunjabiRadio",
       "admob_app_id": "ca-app-pub-9317713735100349~1896122613",
       "banner_ad_unit_id": "ca-app-pub-9317713735100349/4849589017",
@@ -66,7 +66,7 @@
     "french": {
       "ads_enabled": true,
       "banner_ads_enabled": true,
-      "interstitial_ads_enabled": false,
+      "interstitial_ads_enabled": true,
       "notifications_enabled": true,
       "package_name": "com.MyWorld.FrenchRadio",
       "admob_app_id": "ca-app-pub-9317713735100349~4105740507",
@@ -75,17 +75,17 @@
     },
     "telugu": {
       "ads_enabled": true,
-     "banner_ads_enabled": true,
-      "interstitial_ads_enabled": false,
+      "banner_ads_enabled": true,
+      "interstitial_ads_enabled": true,
       "notifications_enabled": true,
       "package_name": "com.MyWorld.TeluguRadio",
       "admob_app_id": "ca-app-pub-9317713735100349~5858802216",
       "banner_ad_unit_id": "ca-app-pub-9317713735100349/1149401017",
-      "interstitial_ad_unit_id": "ca-app-pub-9317713735100349/1149401017"
+      "interstitial_ad_unit_id": "ca-app-pub-9317713735100349/3468383002"
     },
     "kannada": {
       "ads_enabled": true,
-       "banner_ads_enabled": true,
+      "banner_ads_enabled": true,
       "interstitial_ads_enabled": true,
       "notifications_enabled": true,
       "package_name": "com.MyWorld.KannadaRadio",
@@ -95,8 +95,8 @@
     },
     "gujarati": {
       "ads_enabled": true,
-       "banner_ads_enabled": true,
-      "interstitial_ads_enabled": false,
+      "banner_ads_enabled": true,
+      "interstitial_ads_enabled": true,
       "notifications_enabled": true,
       "package_name": "com.MyWorld.GujaratiRadio",
       "admob_app_id": "ca-app-pub-9317713735100349~3216034932",
