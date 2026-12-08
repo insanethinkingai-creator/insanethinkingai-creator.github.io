@@ -1,7 +1,7 @@
 {
   "global_ads_enabled": true,
   "global_notifications_enabled": true,
-  "config_version": 2,
+  "config_version": 3,
   "apps": {
     "malayalam": {
       "ads_enabled": true,
@@ -81,7 +81,7 @@
       "package_name": "com.MyWorld.TeluguRadio",
       "admob_app_id": "ca-app-pub-9317713735100349~5858802216",
       "banner_ad_unit_id": "ca-app-pub-9317713735100349/1149401017",
-      "interstitial_ad_unit_id": "ca-app-pub-9317713735100349/3468383002"
+      "interstitial_ad_unit_id": "ca-app-pub-9317713735100349/4915287774"
     },
     "kannada": {
       "ads_enabled": true,
